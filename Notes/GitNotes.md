@@ -73,3 +73,68 @@ The `-u` (`--set-upstream`) flag establishes a tracking relationship, allowing f
 ```bash
 git push
 ```
+
+---
+
+### 8. Clone an Existing Repository
+```bash
+git clone <repository_url>
+```
+Creates a local copy of an existing remote repository, including its files, commit history, branches, and remote configuration.
+
+Example:
+```bash
+git clone https://github.com/username/my-project.git
+```
+
+---
+
+### 9. Pull Changes from a Remote Repository
+```bash
+git pull origin main
+```
+Fetches the latest commits from the `main` branch of the remote repository named `origin` and automatically merges them into the current local branch.
+
+---
+
+### 10. Create a New Branch
+```bash
+git branch <branch_name>
+```
+Creates a new branch without switching to it. Branches allow you to work on features, fixes, or experiments independently from the main codebase.
+
+Example:
+```bash
+git branch feature-login
+```
+
+---
+
+### 11. Switch to a Branch
+```bash
+git switch <branch_name>
+```
+Changes the current working branch to the specified branch, allowing you to work on its files and commit history.
+
+Example:
+```bash
+git switch feature-login
+```
+
+---
+
+### 12. Merge Branches
+```bash
+git merge <branch_name>
+```
+Integrates the changes from the specified branch into the currently checked-out branch.
+
+Example:
+```bash
+git switch main
+git merge feature-login
+```
+
+This command merges the `feature-login` branch into `main`.
+
+---
